@@ -7,7 +7,7 @@
 3. 打包后目录结构调整为 `hpack/build/{product}`，升级到此版本后，原 `hpack/build` 目录下残留的打包文件可自行删除。
 
 [v1.0.0](https://github.com/iHongRen/hpack/releases/tag/v1.0.0)  -- 2025.04.24
-* 全新成命令形式：hpack pack [更新说明]  
+* 全新的命令形式：hpack pack [更新说明]  
 
 
 [v0.0.1](https://github.com/iHongRen/hpack/tree/0.0.1)  -- 2025.04.10
