@@ -1,3 +1,7 @@
+# 访问由 deepwiki 生成的 wiki
+[hpack wiki](https://deepwiki.com/iHongRen/hpack)
+
+
 # 版本更新：
 
 [v1.0.1](https://github.com/iHongRen/hpack/releases/tag/v1.0.1)  -- 2025.04.28
