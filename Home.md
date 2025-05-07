@@ -3,6 +3,11 @@
 
 
 # 版本更新：
+[v1.0.2](https://github.com/iHongRen/hpack/releases/tag/v1.0.2) -- 2025.05.07  
+封装 hdc 命令，简化使用。先确保自己的终端能使用 hdc -v  
+新增查看连接设备 hpack targets  
+新增查看 UDID hpack -u  
+新增直接安装构建包 hpack install [product]  
 
 [v1.0.1](https://github.com/iHongRen/hpack/releases/tag/v1.0.1)  -- 2025.04.28
 1. 新增对多 product 的支持
